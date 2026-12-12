@@ -24,4 +24,12 @@
          resolving different assets. -->
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
   </PropertyGroup>
+  <!-- Pin the .NET Framework reference-assembly package explicitly. The SDK
+       adds it implicitly only when the host has no net48 targeting pack
+       (Linux, e.g. Dependabot) but not on Windows, so lock files written on
+       one host failed locked-mode restore on the other. Referencing it on
+       every host keeps packages.lock.json identical everywhere. -->
+  <ItemGroup Condition="'$(TargetFrameworkIdentifier)' == '.NETFramework'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
 </Project>
