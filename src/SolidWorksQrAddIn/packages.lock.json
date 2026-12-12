@@ -23,14 +23,14 @@
       },
       "QRCoder": {
         "type": "Transitive",
-        "resolved": "1.8.1",
-        "contentHash": "aGfRFpU/IPexAtEOEXCNxC3fMCAqgn6kqALRvXt6LxVAW0VolSDGHiyrY+o2CJgTITOsMpsrsDi7svMJaJ9Vfg=="
+        "resolved": "1.9.0",
+        "contentHash": "5hLj/PNkFnIcSk9VOJzhBgspByhSkBtF0tAJpWyLOXqZ0c2WE2H8YTWEEOArLkjwXZh5LHfpoqjDwomrJq0mGA=="
       },
       "solidworksqraddin.core": {
         "type": "Project",
         "dependencies": {
           "Clipper2": "[2.0.0, )",
-          "QRCoder": "[1.8.1, )"
+          "QRCoder": "[1.9.0, )"
         }
       }
     }
