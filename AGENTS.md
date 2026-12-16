@@ -2,6 +2,8 @@
 
 Standalone SolidWorks add-in that generates a native QR sketch from text or a URL. Original MVP: GitHub issue #8. Design evidence and rationale: `docs/RESEARCH.md`.
 
+Home: OpenRespirator (SolidWorks).
+
 ## User Guidelines
 
 ### Who is the user?
